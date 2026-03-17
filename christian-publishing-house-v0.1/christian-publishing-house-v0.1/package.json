@@ -1,0 +1,20 @@
+{
+  "name": "christian-publishing-house",
+  "version": "0.1.0",
+  "description": "Christian Publishing House - Affordable faith-based books for South African university students. Featuring the works of Prof. Zacharias Tanee Fomum.",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "vite": "^6.0.0"
+  }
+}
